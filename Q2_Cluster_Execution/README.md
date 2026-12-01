@@ -82,3 +82,33 @@ pause
 These scripts are intended to simplify daemon administration.
 
 The supported daemon commands should be verified against the installed MPJ Express distribution.
+
+## 5. Native C/C++ Compilation
+
+Native compilation allows Java applications to interact with native code through the Java Native Interface (JNI).
+
+### 5.1 Development Environment
+
+The following components are required:
+
+- Visual Studio Community
+- C++ compiler (MSVC)
+- MPJ Express native source files
+- JDK JNI header files
+- Microsoft MPI SDK and runtime
+
+### 5.2 Visual Studio Project
+
+A C++ Dynamic-Link Library project named `MPJNative` was created.
+
+The MPJ native source files include:
+
+```text
+mpjdev_natmpjdev_Comm.c
+mpjdev_natmpjdev_Group.c
+mpjdev_natmpjdev_Intercomm.c
+mpjdev_natmpjdev_NativeRecvRequest.c
+mpjdev_natmpjdev_NativeSendRequest.c
+```
+
+Related header files were also identified and added.
