@@ -23,5 +23,6 @@ public class ScatterGather {
 
         int[] sendBuffer = new int[16];
         int[] receiveBuffer = new int[unitSize];
+        int[] gatherBuffer = new int[16];
     }
 }
