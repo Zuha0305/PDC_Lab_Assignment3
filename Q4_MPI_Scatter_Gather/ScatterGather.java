@@ -14,6 +14,8 @@ public class ScatterGather {
                     "Error: This program requires 4 processes."
                 );
             }
+
+            MPI.Finalize();
         }
     }
 }
