@@ -12,3 +12,21 @@ The objective is to configure the required libraries, create an MPI-based Java a
 - Eclipse IDE for Java Developers
 - MPJ Express 0.44
 - MPJ Express Debugger Plugin
+
+## 3. Environment Configuration
+
+MPJ Express was installed in:
+
+```text
+C:\MPJ
+```
+
+The Java installation was configured using the JAVA_HOME environment variable.
+
+The MPJ Express library was added to the Eclipse project's Java Build Path.
+
+Library location:
+
+```text
+C:\MPJ\lib\mpj.jar
+```
