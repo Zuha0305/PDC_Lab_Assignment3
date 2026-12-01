@@ -30,3 +30,55 @@ MPJ Express provides different communication devices.
 | native | Provides native MPI communication through JNI. |
 
 Different devices are selected according to the execution environment and communication requirements.
+
+## 4. Daemon Administration
+
+MPJ Express uses daemons to manage distributed process execution.
+
+Three Windows batch scripts were prepared for daemon management.
+
+### 4.1 Start Daemon
+
+File: `scripts/start_daemon.bat`
+
+```bat
+@echo off
+set "MPJ_HOME=C:\MPJ"
+
+echo Starting MPJ Express Daemon...
+call "%MPJ_HOME%\bin\mpjdaemon.bat" -boot
+
+pause
+```
+
+### 4.2 Check Daemon Status
+
+File: `scripts/check_daemon.bat`
+
+```bat
+@echo off
+set "MPJ_HOME=C:\MPJ"
+
+echo Checking MPJ Express Daemon...
+call "%MPJ_HOME%\bin\mpjdaemon.bat" -status
+
+pause
+```
+
+### 4.3 Stop Daemon
+
+File: `scripts/stop_daemon.bat`
+
+```bat
+@echo off
+set "MPJ_HOME=C:\MPJ"
+
+echo Stopping MPJ Express Daemon...
+call "%MPJ_HOME%\bin\mpjdaemon.bat" -halt
+
+pause
+```
+
+These scripts are intended to simplify daemon administration.
+
+The supported daemon commands should be verified against the installed MPJ Express distribution.
