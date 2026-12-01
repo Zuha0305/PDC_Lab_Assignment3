@@ -67,5 +67,7 @@ public class ScatterGather {
         for (int value : receiveBuffer) {
             System.out.print(value + " ");
         }
+
+        System.out.println();
     }
 }
