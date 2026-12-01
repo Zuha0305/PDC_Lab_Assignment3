@@ -9,6 +9,11 @@ public class ScatterGather {
         int size = MPI.COMM_WORLD.Size();
 
         if (size != 4) {
+            if (rank == 0) {
+                System.out.println(
+                    "Error: This program requires 4 processes."
+                );
+            }
         }
     }
 }
