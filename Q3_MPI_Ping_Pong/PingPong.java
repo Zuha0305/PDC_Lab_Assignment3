@@ -21,5 +21,8 @@ public class PingPong {
 
         int tag = 100;
         int[] counter = new int[1];
+
+        if (rank == 0) {
+        }
     }
 }
