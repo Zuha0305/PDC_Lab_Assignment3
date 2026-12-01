@@ -40,5 +40,11 @@ public class ScatterGather {
 
             System.out.println();
         }
+
+        MPI.COMM_WORLD.Scatter(
+            sendBuffer, 0, unitSize, MPI.INT,
+            receiveBuffer, 0, unitSize, MPI.INT,
+            0
+        );
     }
 }
