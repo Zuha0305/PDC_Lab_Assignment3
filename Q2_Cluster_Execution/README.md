@@ -17,3 +17,16 @@ localhost
 This configuration represents a local machine for testing purposes.
 
 For an actual distributed cluster, the configuration must contain the appropriate machine hostnames or addresses.
+
+## 3. MPJ Express Device Drivers
+
+MPJ Express provides different communication devices.
+
+| Device | Description |
+| --- | --- |
+| multicore | Executes multiple MPI processes on one computer. |
+| niodev | Uses Java NIO for communication between processes. |
+| hybdev | Supports hybrid parallel execution. |
+| native | Provides native MPI communication through JNI. |
+
+Different devices are selected according to the execution environment and communication requirements.
