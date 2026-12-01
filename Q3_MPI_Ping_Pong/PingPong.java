@@ -24,6 +24,8 @@ public class PingPong {
 
         if (rank == 0) {
             counter[0] = 0;
+
+            System.out.println("Process 0 initialized counter.");
         }
     }
 }
