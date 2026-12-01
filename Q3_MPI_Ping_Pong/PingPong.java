@@ -36,6 +36,10 @@ public class PingPong {
                 System.out.println(
                     "Process 0 sent: " + counter[0]
                 );
+
+                MPI.COMM_WORLD.Recv(
+                    counter, 0, 1, MPI.INT, 1, tag
+                );
             }
         }
     }
