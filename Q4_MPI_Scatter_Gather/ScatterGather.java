@@ -47,5 +47,9 @@ public class ScatterGather {
         );
 
         System.out.println("Process " + rank + " received:");
+
+        for (int value : receiveBuffer) {
+            System.out.print(value + " ");
+        }
     }
 }
