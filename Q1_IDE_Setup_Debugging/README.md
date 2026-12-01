@@ -98,3 +98,21 @@ The Eclipse debugging environment provides the following features:
 - Resume (F8): Continue program execution.
 
 These features help identify logical errors and inspect program execution.
+
+## 7. Multicore vs Remote Debugging
+
+| Multicore Debugging | Remote Debugging |
+| --- | --- |
+| Processes execute on one computer. | Processes may execute on remote machines. |
+| Easier to configure. | Requires additional network configuration. |
+| Useful for local testing. | Useful for distributed applications. |
+
+## 8. Industry Applications
+
+MPI debugging is useful in:
+
+- Scientific computing
+- Weather forecasting
+- Parallel simulations
+- High-performance computing
+- Distributed data processing
