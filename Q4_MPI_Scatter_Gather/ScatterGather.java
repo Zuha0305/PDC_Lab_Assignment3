@@ -76,5 +76,18 @@ public class ScatterGather {
             gatherBuffer, 0, unitSize, MPI.INT,
             0
         );
+
+        if (rank == 0) {
+
+            System.out.println("\nFinal Gathered Array:");
+
+            for (int value : gatherBuffer) {
+                System.out.print(value + " ");
+            }
+
+            System.out.println();
+        }
+
+        MPI.Finalize();
     }
 }
