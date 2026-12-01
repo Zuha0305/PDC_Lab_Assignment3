@@ -59,6 +59,10 @@ public class PingPong {
                 );
 
                 counter[0]++;
+
+                System.out.println(
+                    "Process 1 incremented: " + counter[0]
+                );
             }
         }
     }
