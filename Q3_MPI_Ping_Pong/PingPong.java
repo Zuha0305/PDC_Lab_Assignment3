@@ -26,6 +26,9 @@ public class PingPong {
             counter[0] = 0;
 
             System.out.println("Process 0 initialized counter.");
+
+            while (counter[0] < 10) {
+            }
         }
     }
 }
