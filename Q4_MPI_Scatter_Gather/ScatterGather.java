@@ -26,6 +26,10 @@ public class ScatterGather {
         int[] gatherBuffer = new int[16];
 
         if (rank == 0) {
+
+            for (int i = 0; i < 16; i++) {
+                sendBuffer[i] = i + 1;
+            }
         }
     }
 }
