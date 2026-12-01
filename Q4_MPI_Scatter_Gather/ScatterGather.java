@@ -25,7 +25,6 @@ public class ScatterGather {
         int[] receiveBuffer = new int[unitSize];
         int[] gatherBuffer = new int[16];
 
-        // Process 0 initializes the original array
         if (rank == 0) {
 
             for (int i = 0; i < 16; i++) {
@@ -46,5 +45,7 @@ public class ScatterGather {
             receiveBuffer, 0, unitSize, MPI.INT,
             0
         );
+
+        System.out.println("Process " + rank + " received:");
     }
 }
