@@ -77,5 +77,7 @@ public class PingPong {
                 }
             }
         }
+
+        MPI.Finalize();
     }
 }
