@@ -47,6 +47,9 @@ public class PingPong {
             }
 
         } else if (rank == 1) {
+
+            while (true) {
+            }
         }
     }
 }
