@@ -23,6 +23,7 @@ public class PingPong {
         int[] counter = new int[1];
 
         if (rank == 0) {
+            counter[0] = 0;
         }
     }
 }
