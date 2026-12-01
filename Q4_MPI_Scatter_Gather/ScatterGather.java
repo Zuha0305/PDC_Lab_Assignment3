@@ -60,5 +60,7 @@ public class ScatterGather {
         for (int i = 0; i < unitSize; i++) {
             receiveBuffer[i] *= 2;
         }
+
+        System.out.println("Process " + rank + " doubled:");
     }
 }
