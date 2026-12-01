@@ -20,5 +20,7 @@ public class ScatterGather {
         }
 
         int unitSize = 4;
+
+        int[] sendBuffer = new int[16];
     }
 }
