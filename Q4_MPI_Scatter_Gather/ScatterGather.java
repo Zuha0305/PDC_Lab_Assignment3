@@ -25,6 +25,7 @@ public class ScatterGather {
         int[] receiveBuffer = new int[unitSize];
         int[] gatherBuffer = new int[16];
 
+        // Process 0 initializes the original array
         if (rank == 0) {
 
             for (int i = 0; i < 16; i++) {
@@ -40,6 +41,7 @@ public class ScatterGather {
             System.out.println();
         }
 
+        // Scatter: Distribute 4 elements to each process
         MPI.COMM_WORLD.Scatter(
             sendBuffer, 0, unitSize, MPI.INT,
             receiveBuffer, 0, unitSize, MPI.INT,
@@ -51,5 +53,7 @@ public class ScatterGather {
         for (int value : receiveBuffer) {
             System.out.print(value + " ");
         }
+
+        System.out.println();
     }
 }
