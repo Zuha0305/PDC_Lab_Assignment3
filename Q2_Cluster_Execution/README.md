@@ -225,3 +225,8 @@ Cluster execution and native MPI communication are useful in:
 - Weather forecasting
 - Large-scale numerical computation
 - Distributed processing systems
+## 11. Conclusion
+
+This task introduces the configuration and management of MPJ Express cluster execution, device drivers, daemon administration, native compilation requirements, JVM parameters, Java arguments, and logging.
+
+It also demonstrates the importance of configuring the correct dependencies when integrating Java with native MPI libraries.
