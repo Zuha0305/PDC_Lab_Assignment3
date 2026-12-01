@@ -60,3 +60,11 @@ public class DebugDemo {
     }
 }
 ```
+
+### Explanation
+
+- `MPI.Init(args)` initializes the MPI environment.
+- `Rank()` identifies the current process.
+- `Size()` returns the total number of processes.
+- `rank * 10` demonstrates process-specific calculations.
+- `MPI.Finalize()` terminates the MPI environment.
