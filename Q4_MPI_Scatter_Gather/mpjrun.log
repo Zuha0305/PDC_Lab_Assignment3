@@ -1,0 +1,53 @@
+ DEBUG runtime  -  --MPJRun.java invoked--
+ DEBUG runtime  - [MPJRun.java]: processInput called ...
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - -dport: <40055>
+ DEBUG runtime  - -np: <4>
+ DEBUG runtime  - $MPJ_HOME: <C:\MPJ>
+ DEBUG runtime  - -dir: <null>
+ DEBUG runtime  - -dev: <multicore>
+ DEBUG runtime  - -psl: <131072>
+ DEBUG runtime  - jvmArgs.length: <2>
+ DEBUG runtime  - className : <ScatterGather>
+ DEBUG runtime  - applicationClassPathEntry: <C:\Users\zuhai\OneDrive\Documents\PDC_Lab\PDC_Lab_Assignment3\Q4_MPI_Scatter_Gather>
+ DEBUG runtime  - -yarn: <false>
+ DEBUG runtime  - $HADOOP_HOME: <null>
+ DEBUG runtime  - -amMem: <null>
+ DEBUG runtime  - -amCores: <null>
+ DEBUG runtime  - -containerMem: <null>
+ DEBUG runtime  - -yarnQueue: <null>
+ DEBUG runtime  - -appName: <null>
+ DEBUG runtime  - -amPriority: <null>
+ DEBUG runtime  - -mpjContainerPriority: <null>
+ DEBUG runtime  - -hdfsFolder: <null>
+ DEBUG runtime  -  jvmArgs[0]: <-cp>
+ DEBUG runtime  -  jvmArgs[1]: <.;C:\MPJ\lib\mpj.jar>
+ DEBUG runtime  - appArgs.length: <0>
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - className ScatterGather
+ DEBUG runtime  - mpjHomeDir C:\MPJ
+ DEBUG runtime  - McDaemon is waiting to accept connections ... 
+ DEBUG runtime  - wdir C:\Users\zuhai\OneDrive\Documents\PDC_Lab\PDC_Lab_Assignment3\Q4_MPI_Scatter_Gather
+ DEBUG runtime  - A client has connected
+ DEBUG runtime  - the daemon will start <4> threads
+ DEBUG runtime  - jArgs[0]=-cp
+ DEBUG runtime  - jArgs[1]=.;C:\MPJ\lib\mpj.jar
+ DEBUG runtime  - cp = C:\MPJ/lib/smpdev.jar;C:\MPJ/lib/xdev.jar;C:\MPJ/lib/mpjbuf.jar;C:\MPJ/lib/loader2.jar;C:\MPJ/lib/starter.jar;C:\MPJ/lib/mpiExp.jar
+ DEBUG runtime  - modified: jArgs[0]=-cp
+ DEBUG runtime  - modified: jArgs[1]=C:\MPJ/lib/smpdev.jar;C:\MPJ/lib/xdev.jar;C:\MPJ/lib/mpjbuf.jar;C:\MPJ/lib/loader2.jar;C:\MPJ/lib/starter.jar;C:\MPJ/lib/mpiExp.jar
+ DEBUG runtime  - 0: java
+ DEBUG runtime  - 1: -cp
+ DEBUG runtime  - 2: C:\MPJ/lib/smpdev.jar;C:\MPJ/lib/xdev.jar;C:\MPJ/lib/mpjbuf.jar;C:\MPJ/lib/loader2.jar;C:\MPJ/lib/starter.jar;C:\MPJ/lib/mpiExp.jar
+ DEBUG runtime  - 3: runtime.starter.MulticoreStarter
+ DEBUG runtime  - 4: C:\Users\zuhai\OneDrive\Documents\PDC_Lab\PDC_Lab_Assignment3\Q4_MPI_Scatter_Gather
+ DEBUG runtime  - 5: 4
+ DEBUG runtime  - 6: smpdev
+ DEBUG runtime  - 7: useLocalLoader
+ DEBUG runtime  - 8: .;C:\MPJ\lib\mpi.jar
+ DEBUG runtime  - 9: ScatterGather
+ DEBUG runtime  - creating process-builder object 
+ DEBUG runtime  - wdir =C:\Users\zuhai\OneDrive\Documents\PDC_Lab\PDC_Lab_Assignment3\Q4_MPI_Scatter_Gather
+ DEBUG runtime  - starting the MultithreadStarter.
+ DEBUG runtime  - started the MultithreadStarter.
+ DEBUG runtime  - Stopping the output
+ DEBUG runtime  - outputting ...
