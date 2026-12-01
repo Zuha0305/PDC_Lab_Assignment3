@@ -32,6 +32,10 @@ public class ScatterGather {
             }
 
             System.out.println("Original Array:");
+
+            for (int value : sendBuffer) {
+                System.out.print(value + " ");
+            }
         }
     }
 }
