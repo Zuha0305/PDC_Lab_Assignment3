@@ -16,6 +16,7 @@ public class PingPong {
             }
 
             MPI.Finalize();
+            return;
         }
     }
 }
