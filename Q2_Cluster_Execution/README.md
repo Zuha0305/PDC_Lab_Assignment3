@@ -193,3 +193,35 @@ Argument 2: 2026
 ```
 
 JVM arguments control the virtual machine, whereas application arguments are received through `args[]`.
+
+## 8. MPJ Express Logging
+
+MPJ logging helps monitor execution and identify errors.
+
+The configuration file is located at:
+
+```text
+C:\MPJ\conf\mpjexpress.conf
+```
+
+Logging properties may include:
+
+```ini
+mpjexpress.mpjdaemon.loglevel=OFF
+mpjexpress.mpjrun.loglevel=OFF
+mpjexpress.mpi.loglevel=OFF
+```
+
+For debugging, supported logging properties can be changed to `DEBUG` if they are present in the installed configuration.
+
+Original settings should be restored after debugging if necessary.
+
+## 9. Industry Applications
+
+Cluster execution and native MPI communication are useful in:
+
+- High-performance computing
+- Scientific simulations
+- Weather forecasting
+- Large-scale numerical computation
+- Distributed processing systems
