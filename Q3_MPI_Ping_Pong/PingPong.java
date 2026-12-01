@@ -14,6 +14,8 @@ public class PingPong {
                     "Error: This program requires exactly 2 processes."
                 );
             }
+
+            MPI.Finalize();
         }
     }
 }
