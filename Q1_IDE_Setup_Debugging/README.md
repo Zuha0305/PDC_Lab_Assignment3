@@ -86,3 +86,15 @@ Here:
 - `-cp` specifies the Java classpath.
 
 Actual execution results should be added after successful testing.
+
+## 6. Debugging Features
+
+The Eclipse debugging environment provides the following features:
+
+- Breakpoints: Pause execution at a selected line.
+- Step Into (F5): Enter a method.
+- Step Over (F6): Execute the current line without entering a method.
+- Step Return (F7): Complete the current method and return to its caller.
+- Resume (F8): Continue program execution.
+
+These features help identify logical errors and inspect program execution.
