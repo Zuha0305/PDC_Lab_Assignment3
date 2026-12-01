@@ -71,6 +71,10 @@ public class PingPong {
                 System.out.println(
                     "Process 1 sent: " + counter[0]
                 );
+
+                if (counter[0] >= 10) {
+                    break;
+                }
             }
         }
     }
