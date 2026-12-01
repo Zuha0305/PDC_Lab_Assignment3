@@ -30,6 +30,8 @@ public class ScatterGather {
             for (int i = 0; i < 16; i++) {
                 sendBuffer[i] = i + 1;
             }
+
+            System.out.println("Original Array:");
         }
     }
 }
