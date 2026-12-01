@@ -18,5 +18,7 @@ public class PingPong {
             MPI.Finalize();
             return;
         }
+
+        int tag = 100;
     }
 }
