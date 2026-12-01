@@ -153,3 +153,43 @@ JVM heap parameters control memory allocation.
 | `-Xss1m` | Thread stack size of 1 MB |
 
 These are example settings and should be selected according to system resources and application requirements.
+
+## 7. Java Command-Line Arguments
+
+Java applications receive command-line arguments through:
+
+```java
+public static void main(String[] args)
+```
+
+Example program:
+
+```java
+public class ArgumentDemo {
+    public static void main(String[] args) {
+
+        for (int i = 0; i < args.length; i++) {
+            System.out.println(
+                "Argument " + i + ": " + args[i]
+            );
+        }
+    }
+}
+```
+
+Execution:
+
+```powershell
+javac ArgumentDemo.java
+java ArgumentDemo Hello MPJ 2026
+```
+
+Expected output:
+
+```text
+Argument 0: Hello
+Argument 1: MPJ
+Argument 2: 2026
+```
+
+JVM arguments control the virtual machine, whereas application arguments are received through `args[]`.
