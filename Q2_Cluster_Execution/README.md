@@ -141,3 +141,15 @@ The SDK and runtime are separate components.
 The native DLL still requires correct include paths, linker configuration, compatible architecture, and all required source dependencies.
 
 **Status:** The Visual Studio DLL project and Microsoft MPI installation were initiated. A working MPJ native DLL has not yet been verified.
+
+## 6. JVM Configuration
+
+JVM heap parameters control memory allocation.
+
+| Parameter | Meaning |
+| --- | --- |
+| `-Xms256m` | Initial heap size of 256 MB |
+| `-Xmx1024m` | Maximum heap size of 1024 MB |
+| `-Xss1m` | Thread stack size of 1 MB |
+
+These are example settings and should be selected according to system resources and application requirements.
