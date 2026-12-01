@@ -49,6 +49,10 @@ public class PingPong {
         } else if (rank == 1) {
 
             while (true) {
+
+                MPI.COMM_WORLD.Recv(
+                    counter, 0, 1, MPI.INT, 0, tag
+                );
             }
         }
     }
