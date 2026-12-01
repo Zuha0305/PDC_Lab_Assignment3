@@ -69,5 +69,12 @@ public class ScatterGather {
         }
 
         System.out.println();
+
+        // Gather: Collect processed arrays at Process 0
+        MPI.COMM_WORLD.Gather(
+            receiveBuffer, 0, unitSize, MPI.INT,
+            gatherBuffer, 0, unitSize, MPI.INT,
+            0
+        );
     }
 }
