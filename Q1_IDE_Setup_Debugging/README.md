@@ -68,3 +68,21 @@ public class DebugDemo {
 - `Size()` returns the total number of processes.
 - `rank * 10` demonstrates process-specific calculations.
 - `MPI.Finalize()` terminates the MPI environment.
+
+## 5. Multicore Execution
+
+MPJ Express supports multicore execution, allowing multiple MPI processes to execute on the same computer.
+
+Example execution command:
+
+```powershell
+C:\MPJ\bin\mpjrun.bat -np 2 -dev multicore -cp "C:\path\to\bin;C:\MPJ\lib\mpj.jar" q1debug.DebugDemo
+```
+
+Here:
+
+- `-np 2` specifies two processes.
+- `-dev multicore` selects the multicore device.
+- `-cp` specifies the Java classpath.
+
+Actual execution results should be added after successful testing.
