@@ -55,5 +55,8 @@ public class ScatterGather {
         }
 
         System.out.println();
+
+        for (int i = 0; i < unitSize; i++) {
+        }
     }
 }
