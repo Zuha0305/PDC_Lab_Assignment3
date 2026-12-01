@@ -119,11 +119,15 @@
       <LanguageStandard>stdcpp20</LanguageStandard>
       <PrecompiledHeader>Use</PrecompiledHeader>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include
+C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include\win32;C:\Program Files (x86)\Microsoft SDKs\MPI\Include;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include\win32;%(AdditionalIncludeDirectories);C:\Program Files (x86)\Microsoft SDKs\MPI\Include;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include\win32;C:\Program Files\Microsoft MPI\Inc</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>msmpi.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
@@ -140,21 +144,37 @@
       <LanguageStandard>stdcpp20</LanguageStandard>
       <PrecompiledHeader>Use</PrecompiledHeader>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>;C:\Program Files (x86)\Microsoft SDKs\MPI\Include;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include\win32;%(AdditionalIncludeDirectories);C:\Program Files (x86)\Microsoft SDKs\MPI\Include;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include\win32;C:\Program Files\Microsoft MPI\Inc</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>msmpi.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Comm.h" />
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Group.h" />
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Intercomm.h" />
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Intracomm.h" />
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_NativeRecvRequest.h" />
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_NativeSendRequest.h" />
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_shared.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Comm.c" />
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Group.c" />
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Intercomm.c" />
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Intracomm.c" />
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_NativeRecvRequest.c" />
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_NativeSendRequest.c" />
     <ClCompile Include="dllmain.cpp" />
     <ClCompile Include="pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>

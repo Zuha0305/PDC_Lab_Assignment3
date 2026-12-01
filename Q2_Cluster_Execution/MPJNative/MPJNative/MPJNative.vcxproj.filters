@@ -21,12 +21,51 @@
     <ClInclude Include="pch.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Comm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_shared.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_NativeSendRequest.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_NativeRecvRequest.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Intercomm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Group.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Intracomm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="dllmain.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Comm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Group.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Intercomm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_NativeRecvRequest.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_NativeSendRequest.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\..\..\..\..\MPJ\src\mpjdev\natmpjdev\lib\mpjdev_natmpjdev_Intracomm.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

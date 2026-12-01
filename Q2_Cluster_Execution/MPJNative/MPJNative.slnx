@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="MPJNative/MPJNative.vcxproj" />
+  <Project Path="MPJNative/MPJNative.vcxproj" Id="15fa8763-ad62-4242-b11e-edb090c58c46" />
 </Solution>

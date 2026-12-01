@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zuhai\\OneDrive\\Documents\\PDC_Lab\\PDC_Lab_Assignment3\\Q2_Cluster_Execution\\MPJNative\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15FA8763-AD62-4242-B11E-EDB090C58C46}|MPJNative\\MPJNative.vcxproj|C:\\Users\\zuhai\\OneDrive\\Documents\\PDC_Lab\\PDC_Lab_Assignment3\\Q2_Cluster_Execution\\MPJNative\\MPJNative\\dllmain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{15FA8763-AD62-4242-B11E-EDB090C58C46}|MPJNative\\MPJNative.vcxproj|solutionrelative:MPJNative\\dllmain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dllmain.cpp",
+              "DocumentMoniker": "C:\\Users\\zuhai\\OneDrive\\Documents\\PDC_Lab\\PDC_Lab_Assignment3\\Q2_Cluster_Execution\\MPJNative\\MPJNative\\dllmain.cpp",
+              "RelativeDocumentMoniker": "MPJNative\\dllmain.cpp",
+              "ToolTip": "C:\\Users\\zuhai\\OneDrive\\Documents\\PDC_Lab\\PDC_Lab_Assignment3\\Q2_Cluster_Execution\\MPJNative\\MPJNative\\dllmain.cpp",
+              "RelativeToolTip": "MPJNative\\dllmain.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-01T13:49:56.066Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
