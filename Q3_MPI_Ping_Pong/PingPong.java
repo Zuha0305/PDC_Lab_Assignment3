@@ -45,6 +45,8 @@ public class PingPong {
                     "Process 0 received: " + counter[0]
                 );
             }
+
+        } else if (rank == 1) {
         }
     }
 }
