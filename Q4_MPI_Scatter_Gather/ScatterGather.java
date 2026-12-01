@@ -56,7 +56,9 @@ public class ScatterGather {
 
         System.out.println();
 
+        // Each process doubles its received values
         for (int i = 0; i < unitSize; i++) {
+            receiveBuffer[i] *= 2;
         }
     }
 }
