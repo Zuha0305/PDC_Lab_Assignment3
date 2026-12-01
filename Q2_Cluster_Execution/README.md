@@ -112,3 +112,32 @@ mpjdev_natmpjdev_NativeSendRequest.c
 ```
 
 Related header files were also identified and added.
+
+### 5.3 JNI Requirements
+
+The JDK provides header files required for native Java integration.
+
+Example JDK include directories:
+
+```text
+C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include
+
+C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\include\win32
+```
+
+### 5.4 Microsoft MPI Requirements
+
+Microsoft MPI provides the required development headers and libraries.
+
+Important files include:
+
+```text
+mpi.h
+msmpi.lib
+```
+
+The SDK and runtime are separate components.
+
+The native DLL still requires correct include paths, linker configuration, compatible architecture, and all required source dependencies.
+
+**Status:** The Visual Studio DLL project and Microsoft MPI installation were initiated. A working MPJ native DLL has not yet been verified.
