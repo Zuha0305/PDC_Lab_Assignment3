@@ -28,6 +28,10 @@ public class PingPong {
             System.out.println("Process 0 initialized counter.");
 
             while (counter[0] < 10) {
+
+                MPI.COMM_WORLD.Send(
+                    counter, 0, 1, MPI.INT, 1, tag
+                );
             }
         }
     }
