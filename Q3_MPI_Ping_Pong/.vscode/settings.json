@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "."
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\MPJ\\lib\\mpj.jar",
+        "c:\\MPJ\\lib\\mpi.jar"
+    ]
+}
