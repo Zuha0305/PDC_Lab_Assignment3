@@ -57,6 +57,8 @@ public class PingPong {
                 System.out.println(
                     "Process 1 received: " + counter[0]
                 );
+
+                counter[0]++;
             }
         }
     }
